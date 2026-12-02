@@ -119,6 +119,10 @@
 **On-screen text:** ROCKSTAR PATCHED THE SWEAT 💀
 
 > Also, if you bought the Ultimate Edition and some of your bonus stuff wasn't showing up in stores, that's addressed too.
+>
+> And a few more from Rockstar's official notes: weapons that went invisible or were floating, camera clipping through stuff, Wanted Level bugs, store clerks who just weren't there when you walked in, and clothes disappearing from your wardrobe. All of those are on the fixed list.
+
+**On-screen text:** INVISIBLE WEAPONS · MISSING CLERKS · VANISHING CLOTHES ✅ FIXED
 
 ---
 
@@ -187,7 +191,8 @@ GTA 6 update 1.0.3.0 (PS5: 01.003.000) is out, with around 117 fixes for story p
 8:00 My top 5 fixes ranked
 9:45 Outro
 
-Patch notes: Rockstar Support (Title Update 930.087.001, Nov 30, 2026), as reported by Push Square, TheSixthAxis, Gizmodo, Dot Esports, Sportskeeda and others.
+Official patch notes: https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s
+Coverage: Push Square, TheSixthAxis, Gizmodo, Dot Esports, Sportskeeda and others.
 
 #gta6 #gtavi #gta6update
 ```
@@ -204,6 +209,7 @@ Patch notes: Rockstar Support (Title Update 930.087.001, Nov 30, 2026), as repor
 - **Shorts from this video:** "Rockstar patched the SWEAT 💀" (about 15s), "Stuck on Catering Truck? Do this" (about 15s), "Did GTA 6 get downgraded?" (about 20s).
 
 ## Sources (verify before publishing)
+- **Official:** Rockstar Support, "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)": https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s (found via search; the page itself could not be opened from this session, so read it once before recording)
 - Push Square: GTA 6 patch notes guide & 1.003 news
 - TheSixthAxis: GTA VI 1.003.000 update out now
 - Gizmodo: GTA 6 update fixes 117 bugs
