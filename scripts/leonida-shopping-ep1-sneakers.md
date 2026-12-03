@@ -55,14 +55,15 @@ GTA 6 has a lot of places to buy shoes, and most of them want your money for the
 **[VISUAL: Petty Score card builds in row by row]**
 
 **VO:**
-Every store gets a Petty Score out of ten. Selection, value, location, and drip factor. Then the people of Leonida leave their reviews. They are not nice people.
+Here's how this works. Every store gets a Petty Score out of ten, built from four things. Selection: how much is actually on the shelves. Value: are the prices fair, or are they disrespectful. Location: can you get there without crossing half the state with three stars on you. And drip factor: when you walk out, do you actually look good. Add it up, and every store gets a final verdict: cop, or drop.
+And because this is Leonida, I also checked what the locals are saying. These are their reviews. They are not nice people.
 
 **[ON SCREEN, small: "Store data: gtafits.com, Dec 2026. Could change with updates."]**
 
 ---
 
 ### STORE 1 — WHS (1:00–2:20)
-**Shot list:** map pin **Downtown** → drive-up B-roll → **Shelf Check card: WHS · Downtown · 102 ITEMS** (Canvas High Tops · Ugglies · Moc Toe Boots) → [optional price card] → 2 Petty Reviews → Petty Score
+**Shot list:** map pin **Downtown** → drive-up B-roll → **Shelf Check card: WHS · Downtown · 102 ITEMS** (Canvas High Tops · Ugglies · Moc Toe Boots) → [optional price card] → 3 Petty Reviews → Petty Score
 
 **VO:**
 First up, WHS in Downtown. A hundred and two items on the shelf, and it's the most random shoe store in the game. Canvas high tops, skate shoes, suede sneakers. Then you turn around and there are boots, espadrilles, jeweled sandals, and something called "Ugglies," which they sell in ten colors. Rockstar knew exactly what they were doing with that name.
@@ -76,12 +77,18 @@ If you want variety, WHS has it. If you want something specific, good luck.
 **[PETTY REVIEW — ★★☆☆☆ — "Linda P., Vice City"]**
 > "Sole came off during a police chase. Lost a shoe and my freedom on the same day."
 
+**[PETTY REVIEW — ★★★☆☆ — "Pastor Lewis, Hamlet"]**
+> "Bought my grandson some Ugglies for church. He has not spoken to me since."
+
+**VO:**
+So WHS: great prices, it's everywhere, and the selection is wild in a good way. The drip is just okay. Nobody is stopping you on the street over Ugglies.
+
 **[CARD: Selection 4 · Value 5 · Location 5 · Drip 3 → 8.5/10 — COP]**
 
 ---
 
 ### STORE 2 — PODIUM SPORTS (2:20–3:40)
-**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: PODIUM SPORTS · Downtown · 96 ITEMS** (Classic High Tops · Heat Cushioned Runners · Eris Rook 5 High) → 2 Petty Reviews → Petty Score
+**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: PODIUM SPORTS · Downtown · 96 ITEMS** (Classic High Tops · Heat Cushioned Runners · Eris Rook 5 High) → 3 Petty Reviews → Petty Score
 
 **VO:**
 Podium Sports, also Downtown. Ninety-six items, and almost all of it is actually sneakers. That's the difference. Classic high tops in twelve colorways, including a cat print and a leopard print, if that's your thing. Low tops, tennis shoes, runners, and the good stuff: Eris Rook 1 and Rook 5 highs, which are Leonida's answer to a signature basketball shoe.
@@ -96,12 +103,18 @@ This is the store for people who walk in knowing what they want.
 **[PETTY REVIEW — ★★★★☆ — "Brianna T., Downtown"]**
 > "Employee followed me the whole time. Respect. I WAS going to steal."
 
+**[PETTY REVIEW — ★★★★★ — "Andre B., Vice City"]**
+> "Bought the Rook 5s. Didn't play basketball. Didn't need to."
+
+**VO:**
+Podium gets top marks for selection, because it's almost all shoes, and it's all over Downtown. The prices are fair for what you get. It's the store I'd send a new player to first.
+
 **[CARD: Selection 5 · Value 4 · Location 5 · Drip 4 → 9.0/10 — COP]**
 
 ---
 
 ### STORE 3 — ENDZONE (3:40–4:55)
-**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: ENDZONE · Downtown · 123 ITEMS** (Eris Rook 5 High · Vice City Flamingos Sneakers · Team jerseys) → 2 Petty Reviews → Petty Score
+**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: ENDZONE · Downtown · 123 ITEMS** (Eris Rook 5 High · Vice City Flamingos Sneakers · Team jerseys) → 3 Petty Reviews → Petty Score
 
 **VO:**
 Endzone. Downtown again. This one's a sportswear store, and it's sneakers plus a whole wall of team gear. A hundred twenty-three items. Jerseys, caps, joggers, and here's the cool part for longtime fans: team merch from Liberty City, Los Santos and San Fierro. GTA history, on a hat.
@@ -114,6 +127,12 @@ Price check: caps start around thirty-nine. Jerseys run about a hundred fifteen 
 
 **[PETTY REVIEW — ★★☆☆☆ — "Kevin S., Port Gellhorn"]**
 > "Asked for a size 11. Guy handed me a jersey. I didn't ask for a jersey."
+
+**[PETTY REVIEW — ★☆☆☆☆ — "Ms. Gloria, Ambrosia"]**
+> "Four hundred dollars for a jacket. My first car was four hundred dollars."
+
+**VO:**
+Endzone is a fan store that happens to sell shoes. If you love the old GTA cities, you'll love it in here. If you just came for sneakers, Podium does it better.
 
 **[CARD: Selection 3 · Value 3 · Location 4 · Drip 4 → 7.0/10 — COP (for fans)]**
 
@@ -128,7 +147,7 @@ Three down. The last two are where it gets expensive, and one of them is the big
 ---
 
 ### STORE 4 — CALLUS (5:10–6:30)
-**Shot list:** map pin **Decor District** → upscale street B-roll → **Shelf Check: CALLUS · Decor District · 88 ITEMS** (Wingtip Brogues · Crocodile Work Boots · Sessanta Nove High Tops) → 2 Petty Reviews → Petty Score
+**Shot list:** map pin **Decor District** → upscale street B-roll → **Shelf Check: CALLUS · Decor District · 88 ITEMS** (Wingtip Brogues · Crocodile Work Boots · Sessanta Nove High Tops) → 3 Petty Reviews → Petty Score
 
 **VO:**
 Callus, in the Decor District. Eighty-eight items, the smallest store on the list, but that's because nothing in here is for everybody. Wingtip brogues. Double monk strap shoes. Knee-high leather boots. Exactly one pair of crocodile work boots. And for sneakers, designer high tops from brands like Sessanta Nove and Le Chien.
@@ -143,12 +162,18 @@ Fourteen eighty. For boots. Podium sells a pair of slides for forty.
 **[PETTY REVIEW — ★☆☆☆☆ — "Jaylen K., Port Gellhorn"]**
 > "Walked in with mud on my shoes. They looked at my shoes before they looked at me."
 
+**[PETTY REVIEW — ★★★☆☆ — "Cedric O., Downtown"]**
+> "Bought the snakeskin boots to impress a woman. She left with the boots."
+
+**VO:**
+Callus has the best drip in the game, no question. But value? Zero. Well, one star, because the work boots are almost reasonable.
+
 **[CARD: Selection 3 · Value 1 · Location 3 · Drip 5 → 6.0/10 — DROP (unless you just hit a heist)]**
 
 ---
 
 ### STORE 5 — ERIS (6:30–7:55)
-**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: ERIS · Downtown · 224 ITEMS** (Eris Rise Low · Eris Rook 1 High Customs · DWNPLY x Eris High Tops) → 2 Petty Reviews → Petty Score
+**Shot list:** map pin **Downtown** → drive-up → **Shelf Check: ERIS · Downtown · 224 ITEMS** (Eris Rise Low · Eris Rook 1 High Customs · DWNPLY x Eris High Tops) → 3 Petty Reviews → Petty Score
 
 **VO:**
 And the big one: Eris. This is the brand's own flagship in Downtown, and it has two hundred twenty-four items, more than any other store on this list. It's two lines: Eris Basics and Eris Elite. Bodysuits, bombers, windbreakers, track pants. For shoes, you get the Eris Rise Low, the Rook 1 High and the Strife 360, in Basics, Customs, Elite and Origins versions, plus a collab shoe, the DWNPLY x Eris High Top.
@@ -161,6 +186,12 @@ Here's the honest take, though. Eris is a sportswear store first. Only about fif
 
 **[PETTY REVIEW — ★★☆☆☆ — "Derrick J., Downtown"]**
 > "Came for shoes. Left in a matching tracksuit, a bodysuit, and a windbreaker. I am not an athlete."
+
+**[PETTY REVIEW — ★★★★★ — "Coach Darnell, Ambrosia"]**
+> "Me again. The gator got me. Buried in Eris Elite. He would have wanted that."
+
+**VO:**
+Eris loses points because there's only one of them, and you're paying for the name. But for a full fit, head to toe, it's the best in the game.
 
 **[CARD: Selection 4 · Value 3 · Location 3 · Drip 5 → 7.5/10 — COP (for the full fit)]**
 
