@@ -2,7 +2,7 @@
 
 **Runtime target:** 8:30–9:30 (~1,350 spoken words at ~150 wpm)
 **Format:** voiceover plus graphics. **No gameplay recording needed** (see "Footage plan").
-**Voice:** ElevenLabs "Carter" (voice_id fIZCvZKbNUrjUjDHiI4U), same as the soundtrack video.
+**Voice:** ElevenLabs "Drag Jackson" (voice_id SHiZvifpX6NOyojATxRy): deep, raspy, Southern, middle-aged. Model eleven_v4. Start each section with a direction tag like `[relaxed, confident, Southern drawl]`. This voice reads at about 200 words a minute, so add `[slow, unhurried]` or split the VO into section-by-section takes with pauses between them.
 **Store data source:** gtafits.com store pages (pulled Dec 3, 2026). Full data: `scripts/data/gtafits-stores.md`.
 
 ---
