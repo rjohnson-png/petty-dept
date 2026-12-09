@@ -1,0 +1,74 @@
+# Handoff: Petty Reviews with OG
+
+Written Dec 9, 2026, before vidIQ is switched to the OGpettyreviews@gmail.com login.
+A new session should read this first.
+
+## Accounts
+
+| Platform | Account | Notes |
+|---|---|---|
+| YouTube | Petty Reviews with OG, @pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA` | Channel all the videos below are on |
+| Instagram | @OGpettyreviews | **Not connected to vidIQ yet.** vidIQ plan allows 1 Instagram account |
+| Instagram | @south_side_petty | Main brand; disconnected from vidIQ. Fit reviews and Twitch clips |
+| Email | OGpettyreviews@gmail.com | Gmail connector is connected; fit submissions come in here |
+| TikTok | @pettydept | |
+
+## First steps in the new session
+
+1. Run `vidiq_user_channels`. If the YouTube channel isn't listed, link it with `vidiq_connect_youtube_channel`.
+2. Run `vidiq_balance` to see the new account's credits.
+3. Run `vidiq_user_videos` and compare against the schedule below.
+
+## YouTube schedule (all times ET)
+
+| Video | ID | Goes public | Captions |
+|---|---|---|---|
+| The 10 Most-Streamed GTA 6 Songs (long) | `Cthxg-zXqJg` | Public since Dec 8, 12 PM | SRT still needs uploading in Studio |
+| The #1 Most-Streamed GTA 6 Song Is NOT Justice | `mphwHD7zm6c` | Public since Dec 8, 5 PM | SRT still needs uploading in Studio |
+| A Daft Punk Member Is On The GTA 6 Soundtrack | `Lxx7je0AKH4` | Dec 9, 5 PM | Burned in. Has no tags (old copy had: daft punk, gta 6, gta 6 soundtrack, gta vi, travis scott) |
+| Your GTA 6 Fit Is Trash. Prove Me Wrong. | `TujNkLUojoI` | Dec 10, 12 PM | Burned in |
+| GTA 6's Soundtrack Just Made Billboard History | Uploads around 3:15 AM Dec 10 (draft `37886c13-9281-4442-8e4f-5ee5d7534ad1`) | Dec 10, 5 PM | Burned in. Check it uploaded |
+| OG Rates Jason & Lucia's GTA 6 Fits | `seGrnSS1wiU` | Fri Dec 11, 4 PM | Burned in |
+
+**Old copies without captions:** all private. Delete them in Studio after the new ones are checked.
+`S5DPgH0ZEcQ` (J&L), `N4b7uE_E50k` (Daft Punk), `wKD25c-nLyk` (call-out), `4rQGft_r0dE` (Billboard).
+
+## Limits
+
+- vidIQ: 3 YouTube uploads a day, resetting at midnight PT (3 AM ET). That limit was on the old login; check whether the new one has the same.
+- Uploads in YouTube Studio don't count toward vidIQ's limit.
+- Free in vidIQ: drafts, uploading and publishing. Costs credits: comment checks (5), watching a Reel (10), video edits (5).
+- vidIQ can't post or reply to Instagram comments. It can reply to YouTube comments only.
+
+## Rules (always apply)
+
+- Don't post anything without the user approving the draft first.
+- Flag uncertainty. Never invent sources, URLs, quotes or stats.
+- Note when a topic may have changed since the latest data.
+- Parody reviews are fine, but no Yelp name or branding.
+- No copyrighted album audio. No AI-generated fake GTA footage.
+- Viewer fits need permission (wording is in `scripts/og-rates-fits-plan.md`), and the gamertag must be credited.
+- Don't bypass Cloudflare or bot protection.
+- Every long video and Short gets burned-in captions (SRTs are in `captions/`).
+
+## Posting times (from research done Dec 9)
+
+- Fit-review Shorts: **Fit Check Friday at 4–5 PM ET** is the main slot. Thursday 5 PM is second. Saturday or Sunday 7–9 PM is a test slot.
+- Keep weekday 12 PM for long videos.
+- These are general studies; switch to the channel's own Studio data once there are 10–15 Shorts.
+
+## Open items
+
+- Upload SRTs in Studio for `Cthxg-zXqJg` and `mphwHD7zm6c`.
+- Connect @OGpettyreviews Instagram to vidIQ once the user is ready.
+- Pinned "second opinion" score-card comments for 4 @south_side_petty review Reels were written; the user posts them by hand.
+- Waiting on an answer: Shorts 2 and 3 show the @SouthSidePetty handle. Swap it to @pettyreviews-og on future Shorts?
+- "OG Rates YOUR Fits #1" once 3–5 submissions arrive (sort email into Fits/To Rate, Fits/Needs Gamertag, Fits/Rated).
+- Prices for the Signature menu in the tattoo-shop episode (`scripts/petty-reviews-tattoo-shops.md`).
+- PR #2 on branch `claude/gta6-video-performance-jjdqrm`: merge only with the user's approval.
+
+## Where things are
+
+- `scripts/og-rates-fits-plan.md`: fit-review plan, submission methods, permission wording, score-card template.
+- `captions/`: SRT files for every video above.
+- `scripts/`: video scripts.
