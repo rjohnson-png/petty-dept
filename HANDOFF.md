@@ -29,13 +29,12 @@ On Dec 9 vidIQ ended up signed in to a third account, one that can edit South Si
 |---|---|---|---|
 | The 10 Most-Streamed GTA 6 Songs (long) | `Cthxg-zXqJg` | Public since Dec 8, 12 PM | SRT still needs uploading in Studio |
 | The #1 Most-Streamed GTA 6 Song Is NOT Justice | `mphwHD7zm6c` | Public since Dec 8, 5 PM | SRT still needs uploading in Studio |
-| A Daft Punk Member Is On The GTA 6 Soundtrack | `Lxx7je0AKH4` | Dec 9, 5 PM | Burned in. Has no tags (old copy had: daft punk, gta 6, gta 6 soundtrack, gta vi, travis scott) |
+| A Daft Punk Member Is On The GTA 6 Soundtrack | `Lxx7je0AKH4` | Dec 9, 5 PM | Burned in. Tags added in Studio |
 | Your GTA 6 Fit Is Trash. Prove Me Wrong. | `TujNkLUojoI` | Dec 10, 12 PM | Burned in |
 | GTA 6's Soundtrack Just Made Billboard History | Uploaded by hand in Studio on Dec 9 (ID not recorded yet) | Dec 10, 5 PM | Burned in |
 | OG Rates Jason & Lucia's GTA 6 Fits | `seGrnSS1wiU` | Fri Dec 11, 4 PM | Burned in |
 
-**Old copies without captions:** all private. Delete them in Studio after the new ones are checked.
-`S5DPgH0ZEcQ` (J&L), `N4b7uE_E50k` (Daft Punk), `wKD25c-nLyk` (call-out), `4rQGft_r0dE` (Billboard).
+**Old copies without captions:** deleted in Studio on Dec 9.
 
 ## Limits
 
