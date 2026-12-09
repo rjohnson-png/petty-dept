@@ -65,6 +65,10 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Keep weekday 12 PM for long videos.
 - These are general studies; switch to the channel's own Studio data once there are 10–15 Shorts.
 
+## Weekly jobs
+
+- **Fridays at 8:13 AM ET:** a scheduled task (`trig_012ewLfwSmkMGw9GXeS3U2Tx`) builds the "Second Opinion" long video from the week's @south_side_petty fit reviews, following `scripts/weekly-second-opinion.md`. It only makes a draft; the user approves before anything is posted.
+
 ## Open items
 
 - Upload SRTs in Studio for `Cthxg-zXqJg` and `mphwHD7zm6c`.
