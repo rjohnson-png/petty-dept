@@ -13,6 +13,10 @@ A new session should read this first.
 | Email | OGpettyreviews@gmail.com | Gmail connector is connected; fit submissions come in here |
 | TikTok | @pettydept | |
 
+## vidIQ login
+
+On Dec 9 vidIQ ended up signed in to a third account, one that can edit South Side Petty and Mini Money Makers Lab but **not** Petty Reviews with OG. The plan is to reconnect it with OGpettyreviews@gmail.com. Drafts made under the earlier login aren't visible from the others.
+
 ## First steps in the new session
 
 1. Run `vidiq_user_channels`. If the YouTube channel isn't listed, link it with `vidiq_connect_youtube_channel`.
@@ -27,7 +31,7 @@ A new session should read this first.
 | The #1 Most-Streamed GTA 6 Song Is NOT Justice | `mphwHD7zm6c` | Public since Dec 8, 5 PM | SRT still needs uploading in Studio |
 | A Daft Punk Member Is On The GTA 6 Soundtrack | `Lxx7je0AKH4` | Dec 9, 5 PM | Burned in. Has no tags (old copy had: daft punk, gta 6, gta 6 soundtrack, gta vi, travis scott) |
 | Your GTA 6 Fit Is Trash. Prove Me Wrong. | `TujNkLUojoI` | Dec 10, 12 PM | Burned in |
-| GTA 6's Soundtrack Just Made Billboard History | Uploads around 3:15 AM Dec 10 (draft `37886c13-9281-4442-8e4f-5ee5d7534ad1`) | Dec 10, 5 PM | Burned in. Check it uploaded |
+| GTA 6's Soundtrack Just Made Billboard History | Uploaded by hand in Studio on Dec 9 (ID not recorded yet) | Dec 10, 5 PM | Burned in |
 | OG Rates Jason & Lucia's GTA 6 Fits | `seGrnSS1wiU` | Fri Dec 11, 4 PM | Burned in |
 
 **Old copies without captions:** all private. Delete them in Studio after the new ones are checked.
