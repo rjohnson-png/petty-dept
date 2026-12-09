@@ -20,7 +20,7 @@ Read `HANDOFF.md` first. Its standing rules all apply.
   - **Multi-fit:** one row per fit with my /10. Put OG's score as a grey "OG: n" tag when the Reel showed one. Overall becomes AVERAGE.
 - Only rate what's shown. Don't invent prices or pieces.
 - Credit every creator exactly as shown on screen.
-- Render the cards with `scorecards/mkcards.py`. Add the new entries to `scorecards/README.md`.
+- Render the cards with `scorecards/mkcard_v2.py` (card v2: Price-to-Flex, Petty deduction, rank badge). For multi-fit Reels, make one v2 card per fit. Add the new entries to `scorecards/README.md`.
 
 ## 3. Build the long video (1920×1080)
 
