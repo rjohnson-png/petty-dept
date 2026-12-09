@@ -69,7 +69,7 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 
 - Upload SRTs in Studio for `Cthxg-zXqJg` and `mphwHD7zm6c`.
 - Connect @OGpettyreviews Instagram to vidIQ once the user is ready.
-- Pinned "second opinion" score-card comments for 4 @south_side_petty review Reels were written; the user posts them by hand.
+- Second-opinion score cards for 4 @south_side_petty review Reels are in `scorecards/` (see its README). The user posts the comments and cards by hand, because vidIQ can't post Instagram comments.
 - Waiting on an answer: Shorts 2 and 3 show the @SouthSidePetty handle. Swap it to @pettyreviews-og on future Shorts?
 - "OG Rates YOUR Fits #1" once 3–5 submissions arrive (sort email into Fits/To Rate, Fits/Needs Gamertag, Fits/Rated).
 - Prices for the Signature menu in the tattoo-shop episode (`scripts/petty-reviews-tattoo-shops.md`).
@@ -80,3 +80,4 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - `scripts/og-rates-fits-plan.md`: fit-review plan, submission methods, permission wording, score-card template.
 - `captions/`: SRT files for every video above.
 - `scripts/`: video scripts.
+- `scorecards/`: Fit Check card template, generator and finished cards.
