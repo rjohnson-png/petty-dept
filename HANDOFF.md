@@ -15,7 +15,12 @@ A new session should read this first.
 
 ## vidIQ login
 
-On Dec 9 vidIQ ended up signed in to a third account, one that can edit South Side Petty and Mini Money Makers Lab but **not** Petty Reviews with OG. The plan is to reconnect it with OGpettyreviews@gmail.com. Drafts made under the earlier login aren't visible from the others.
+Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
+
+- Petty Reviews with OG is linked and `canPublish` is true.
+- Credits: 2,000, refilling Jan 9, 2027.
+- No Instagram account is connected yet.
+- Drafts made under the earlier vidIQ logins aren't visible from this one.
 
 ## First steps in the new session
 
