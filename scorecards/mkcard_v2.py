@@ -60,7 +60,7 @@ def card(name, tag, rows, flex, base, deduction, roast, transparent=False, outdi
     os.makedirs(outdir, exist_ok=True)
     hp = os.path.abspath(f"{outdir}/{name}.html")
     open(hp, "w").write(page)
-    subprocess.run(["node", "scorecards/shot.js", hp, f"{outdir}/{name}.png"], check=True)
+    subprocess.run(["node", "scorecards/shot.js", hp, f"{outdir}/{name}.png"] + (["--transparent"] if transparent else []), check=True)
     os.remove(hp)
     return final
 
@@ -70,3 +70,33 @@ if __name__ == "__main__":
          [("👕 Top", 4), ("👖 Bottoms", 4), ("👟 Shoes", 2), ("💎 Extras", 3)],
          flex=2, base=7.5, deduction=(0.1, "$805 on the ears, $31 on the feet"),
          roast="The shoes walked in from a different fit.")
+
+
+MULTI_CSS = """
+.mrow{display:flex;justify-content:space-between;align-items:center;font-size:40px;padding:14px 0;border-bottom:2px solid rgba(255,255,255,.12)}
+.og{color:#bbb;font-size:28px;margin-left:12px}
+.num{font-family:IB;color:#FFD23F;font-size:54px}
+"""
+
+def card_multi(name, tag, fits, deduction, roast, transparent=False, outdir="scorecards/out"):
+    """fits: [(label, my score, OG score or None)]. The final score is the average minus the deduction."""
+    avg = sum(f[1] for f in fits) / len(fits)
+    final = round(avg - (deduction[0] if deduction else 0), 1)
+    label, bg, fg = tier(final)
+    r = "".join(f'<div class="mrow"><div>{l}{f"<span class=og>OG: {o}</span>" if o is not None else ""}</div>'
+                f'<div class="num">{s:g}</div></div>' for l, s, o in fits)
+    ded = (f'<div class="ded"><b>PETTY DEDUCTION −{deduction[0]}</b>{html.escape(deduction[1])}</div>'
+           if deduction else "")
+    page = f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS.replace('%BG%', 'transparent' if transparent else 'linear-gradient(160deg,#1a1036 0%,#5b1f6e 55%,#c23a6b 100%)')}{MULTI_CSS}</style></head><body><div class="card">
+<div class="brand">PETTY REVIEWS WITH OG</div><div class="title">FIT CHECK</div><div class="tag">{tag}</div>
+{r}{ded}
+<div class="overall"><div class="ol">AVERAGE</div><div class="score">{final:g}</div><div class="out">/10</div></div>
+<div class="badge" style="background:{bg};color:{fg}">{label}</div>
+<div class="roast">"{html.escape(roast)}"</div>
+<div class="foot">@pettyreviews-og · @OGpettyreviews</div></div></body></html>"""
+    os.makedirs(outdir, exist_ok=True)
+    hp = os.path.abspath(f"{outdir}/{name}.html")
+    open(hp, "w").write(page)
+    subprocess.run(["node", "scorecards/shot.js", hp, f"{outdir}/{name}.png"] + (["--transparent"] if transparent else []), check=True)
+    os.remove(hp)
+    return final
