@@ -85,3 +85,9 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - `captions/`: SRT files for every video above.
 - `scripts/`: video scripts.
 - `scorecards/`: Fit Check card template, generator and finished cards.
+
+## Dec 10 change: response content lives on Petty Reviews with OG
+- Second Opinion / response Shorts and score cards about @south_side_petty reviews now post to **@pettyreviews-og**, not South Side Petty.
+- The Friday task (`trig_012ewLfwSmkMGw9GXeS3U2Tx`) now drafts for Petty Reviews with OG.
+- Second Opinion v2 Short: vidIQ draft `9bf7bc3c-285d-415c-ad09-f7de48830c26`, planned public Fri Dec 11 4 PM ET (only scheduled once the user approves publishing).
+- Community posts with the card images: the user posts them in Studio (vidIQ can't).

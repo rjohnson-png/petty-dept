@@ -40,7 +40,7 @@ Read `HANDOFF.md` first. Its standing rules all apply.
 
 ## 4. Draft and hand off for approval
 
-- **Destination:** South Side Petty YouTube (@southsidepetty, `UC7IIma6Y26Zv1krGJdLNmNQ`). It must be linked to the current vidIQ login (check `vidiq_user_channels`).
+- **Destination (changed Dec 10):** Petty Reviews with OG YouTube (@pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA`), already linked to vidIQ. Response videos and score cards about @south_side_petty reviews post here, not on South Side Petty.
   - If it isn't linked, send the link from `vidiq_connect_youtube_channel` and stop at the draft.
 - **Title pattern:** `I Rated OG's GTA 6 Fit Ratings: Week of <Mon D> 🧾`
 - **Description:**
