@@ -105,3 +105,9 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 ## Friday long videos (from Dec 11)
 - 3 long videos every Friday on @pettyreviews-og: GTA 6 fits, NBA tunnel fits, NFL tunnel fits (5–8 min each). Spec: `scripts/friday-long-videos.md`.
 - Tuesday tunnel tier list dropped. Fridays get 2 Shorts instead of 4.
+
+## Dec 11: Friday GTA long video (Second Opinion, week of Dec 11)
+- Built 7:36, 1920x1080, with burned-in captions (voiceover and reel audio). Build script: `scripts/longvideo/build_second_opinion.py`; timings live in `scripts/longvideo/*-2026-12-11.*`.
+- Captions SRT: `captions/ssp-second-opinion-week-2026-12-11.srt`.
+- vidIQ uploadId `057be814-53d3-4311-ad91-228cd4287f65`. Draft postId `1d6b2421-a8a5-45c3-81fd-4b51325384a5` (rev 6b4c9f5f): private, planned 5 PM ET Dec 11 on Petty Reviews with OG. **Not published; waiting on the user's approval.** After publishing, re-set publishAt with update_video.
+- Credits: ElevenLabs 1,024 (about 12.9k left until about Jan 2). vidIQ about 48.
