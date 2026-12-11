@@ -91,3 +91,8 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - The Friday task (`trig_012ewLfwSmkMGw9GXeS3U2Tx`) now drafts for Petty Reviews with OG.
 - Second Opinion v2 Short: YouTube `h3sAlVO3yLg`, uploaded private, goes public Fri Dec 11 4 PM ET (21:00Z).
 - Community posts with the card images: the user posts them in Studio (vidIQ can't).
+
+## Daily 4 Shorts (from Sat Dec 12)
+- Scheduled task "Daily 4 Shorts" (`trig_01Khii6uEwBJNF1MUYvVYJgR`), every day 8:48 AM ET. Spec: `scripts/daily-4-shorts.md`.
+- Slots 12 PM / 4 PM / 7 PM / 9 PM ET on @pettyreviews-og. Drafts only until the user approves.
+- 3 upload via vidIQ (daily limit, unconfirmed on this login); the 4th goes to the user for Studio.
