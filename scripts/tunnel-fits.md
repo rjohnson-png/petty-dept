@@ -15,10 +15,8 @@ comments and subs per Short against the GTA Shorts and decide whether sports get
 - Voiceover + burned-in captions, same build as the GTA Shorts. Voice says "look it up" style CTA, since no photo is shown.
 - Title pattern: "Grading [Player]'s Tunnel Fit 🧾 [Score]/10 #Shorts". Tags: tunnel fit, nba fits, nfl fits, fit check, [player], [brands].
 
-## Weekly: tunnel-fit tier list (Tuesday, after NFL Sunday/Monday)
-- Scheduled task "Weekly Tunnel Fit Tier List". Pull the week's daily tunnel-fit cards + up to 4 new looks.
-- Tiers: CERTIFIED DRIP 💧 / CLEAN ✅ / MID 😐 / STRAIGHT TO JAIL 🚔. 1080x1920 Short, up to 60 s, card-only.
-- Draft only, wait for approval. Posts at 4 PM ET that Tuesday (takes one of the 4 slots that day).
+## Weekly
+The Tuesday tier list was dropped on Dec 11. The weekly recap is now the Friday NBA and NFL long videos (scripts/friday-long-videos.md).
 
 ## Channel description (for a sports channel later, or the About section during the test)
 Grading the wildest, cleanest, and most questionable NBA and NFL tunnel fits every single week. Welcome to Petty Reviews with OG,
@@ -33,4 +31,4 @@ Subscribe for:
 • Designer Brand & Sneaker Price Breakdowns
 • All-Star, Draft Night & Playoff Fashion Recaps
 
-Drop a comment on who had the best fit this week, and hit subscribe for a new tunnel fit every day and the tier list every Tuesday.
+Drop a comment on who had the best fit this week, and hit subscribe for a new tunnel fit every day and full NBA & NFL recaps every Friday.

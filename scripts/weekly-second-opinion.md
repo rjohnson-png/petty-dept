@@ -40,6 +40,7 @@ Read `HANDOFF.md` first. Its standing rules all apply.
 
 ## 4. Draft and hand off for approval
 
+- **Length (changed Dec 11):** 5–8 minutes. See scripts/friday-long-videos.md.
 - **Destination (changed Dec 10):** Petty Reviews with OG YouTube (@pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA`), already linked to vidIQ. Response videos and score cards about @south_side_petty reviews post here, not on South Side Petty.
   - If it isn't linked, send the link from `vidiq_connect_youtube_channel` and stop at the draft.
 - **Title pattern:** `I Rated OG's GTA 6 Fit Ratings: Week of <Mon D> 🧾`

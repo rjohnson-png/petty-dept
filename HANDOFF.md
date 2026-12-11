@@ -101,3 +101,7 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Daily: 3 GTA + 1 tunnel-fit Short on @pettyreviews-og. Weekly tunnel tier list on Tuesdays. Spec: `scripts/tunnel-fits.md`.
 - Card-only (no team/league photos, no AI athletes). Prices only from real listings.
 - Dec 26: compare results and decide whether sports gets its own channel.
+
+## Friday long videos (from Dec 11)
+- 3 long videos every Friday on @pettyreviews-og: GTA 6 fits, NBA tunnel fits, NFL tunnel fits (5–8 min each). Spec: `scripts/friday-long-videos.md`.
+- Tuesday tunnel tier list dropped. Fridays get 2 Shorts instead of 4.

@@ -6,7 +6,7 @@ Set up Dec 11, 2026. Runs every day at 8:48 AM ET (scheduled task "Daily 4 Short
 Petty Reviews with OG YouTube (@pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA`), linked to vidIQ.
 
 ## Slots (ET)
-12 PM · 4 PM · 7 PM · 9 PM. These are a starting point; check analytics after 1–2 weeks.
+12 PM · 4 PM · 7 PM · 9 PM. Fridays: only 2 Shorts (12 PM, 4 PM), because of the 3 long videos. These are a starting point; check analytics after 1–2 weeks.
 
 ## Steps
 1. Read HANDOFF.md and the rules there. Reviews only.
