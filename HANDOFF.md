@@ -96,3 +96,8 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Scheduled task "Daily 4 Shorts" (`trig_01Khii6uEwBJNF1MUYvVYJgR`), every day 8:48 AM ET. Spec: `scripts/daily-4-shorts.md`.
 - Slots 12 PM / 4 PM / 7 PM / 9 PM ET on @pettyreviews-og. Drafts only until the user approves.
 - 3 upload via vidIQ (daily limit, unconfirmed on this login); the 4th goes to the user for Studio.
+
+## NBA/NFL tunnel-fit test (Dec 12–26)
+- Daily: 3 GTA + 1 tunnel-fit Short on @pettyreviews-og. Weekly tunnel tier list on Tuesdays. Spec: `scripts/tunnel-fits.md`.
+- Card-only (no team/league photos, no AI athletes). Prices only from real listings.
+- Dec 26: compare results and decide whether sports gets its own channel.

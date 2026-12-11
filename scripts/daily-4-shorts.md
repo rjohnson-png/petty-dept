@@ -10,7 +10,7 @@ Petty Reviews with OG YouTube (@pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA`), li
 
 ## Steps
 1. Read HANDOFF.md and the rules there. Reviews only.
-2. Pick 4 review topics, in this order of preference:
+2. Pick 3 GTA review topics + 1 NBA/NFL tunnel-fit review (2-week test from Dec 12; see scripts/tunnel-fits.md). GTA topics, in this order of preference:
    1. New @south_side_petty fit-review Reels → Second Opinion Short.
    2. Single-fit cards split out of Reels already covered (no repeats of a fit already posted as its own Short).
    3. Viewer fits from DMs, only with permission and gamertag credit.
