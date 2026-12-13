@@ -58,6 +58,7 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Viewer fits need permission (wording is in `scripts/og-rates-fits-plan.md`), and the gamertag must be credited.
 - Don't bypass Cloudflare or bot protection.
 - Every long video and Short gets burned-in captions (SRTs are in `captions/`).
+- **Lucia/Jason tags (from Dec 12):** any post where Lucia or Jason appears (official footage, or a player fit worn on either character) gets a description line for whichever character is in it: `Lucia: @mannilpreze on Instagram · Jason: @dylan_rourke on Instagram`. Write "on Instagram" because a bare @ on YouTube links to a YouTube channel with that name.
 
 ## Posting times (from research done Dec 9)
 
@@ -123,3 +124,9 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 ### Dec 11 GTA long video — posted
 - YouTube `_Q-TLnX1wSw` on Petty Reviews with OG (https://www.youtube.com/watch?v=_Q-TLnX1wSw)
 - Private, scheduled public Sun Dec 13 2026 5:00 PM ET (2026-12-13T22:00:00Z), re-set via update_video after publish dropped the time.
+
+### Dec 12: Lucia/Jason tags added to existing videos (25 vidIQ credits)
+- Both: `seGrnSS1wiU`, `h3sAlVO3yLg`, `_Q-TLnX1wSw`.
+- Lucia only: `RRCwbc0WZfc` ($385 shorts), `FlT6evDHTj0` (stores; hook shows a woman in a gold dress, likely Lucia).
+- Not tagged (neither character on screen): songs videos, Daft Punk, Billboard, fit callout `TujNkLUojoI`, free NPC drip `fHUhvd3ubic`.
+- $240 shades (Studio upload by the user) shows Jason: add `Jason: @dylan_rourke on Instagram` in Studio.
