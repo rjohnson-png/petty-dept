@@ -111,3 +111,11 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Captions SRT: `captions/ssp-second-opinion-week-2026-12-11.srt`.
 - vidIQ uploadId `057be814-53d3-4311-ad91-228cd4287f65`. Draft postId `1d6b2421-a8a5-45c3-81fd-4b51325384a5` (rev 6b4c9f5f): private, planned 5 PM ET Dec 11 on Petty Reviews with OG. **Not published; waiting on the user's approval.** After publishing, re-set publishAt with update_video.
 - Credits: ElevenLabs 1,024 (about 12.9k left until about Jan 2). vidIQ about 48.
+
+## Dec 12 daily Shorts (posted after approval, late, so the slots moved)
+- Free NPC drip: `fHUhvd3ubic`. Public since Dec 12, 7:30 PM ET.
+- 3 stores: `FlT6evDHTj0`. Private, goes public Dec 12, 10:30 PM ET (03:30Z Dec 13).
+- $385 shorts: `RRCwbc0WZfc`. Private, goes public Dec 13, 10:00 AM ET.
+- $240 shades: file sent for the user to upload in Studio (not uploaded by me).
+- Publishing dropped the publish time again; it was re-set with update_video (15 vidIQ credits).
+- No tunnel-fit Short: news sites are blocked in this environment.
