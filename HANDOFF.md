@@ -136,3 +136,11 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - `seGrnSS1wiU`, `_Q-TLnX1wSw`, `RRCwbc0WZfc`, `FlT6evDHTj0`, `fHUhvd3ubic`: "Footage: Rockstar Games" changed to "Footage: @RockstarGames".
 - Not changed (no Rockstar footage): songs videos, Daft Punk, Billboard, fit callout, card-only Second Opinion `h3sAlVO3yLg`.
 - $240 shades (user's Studio upload): use "Footage: @RockstarGames".
+
+### Dec 13 daily Shorts — posted (approved 12:09 PM ET, so slot 1 moved from 12 to 2 PM)
+- ears805 (@gemothy, 7.4): `iCXGP4uJxSI`. Private, goes public 2:00 PM ET (19:00Z).
+- chain6712 (@notrllysage, 6.9): `eodi97GsH3E`. Private, goes public 4:00 PM ET (21:00Z).
+- legends (@Mariano4573/@Kratos476fame/@kvviks, 7.2): `WKnwSS5IcKU`. Private, goes public 7:00 PM ET (00:00Z Dec 14).
+- Publishing dropped the times again; all 3 re-set with update_video (15 vidIQ credits).
+- No 9 PM slot: top-fits Short skipped (creator gamertags incomplete), no tunnel fit (news sites blocked).
+- Running low on unreviewed fits for the next daily run.
