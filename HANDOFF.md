@@ -58,6 +58,7 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Viewer fits need permission (wording is in `scripts/og-rates-fits-plan.md`), and the gamertag must be credited.
 - Don't bypass Cloudflare or bot protection.
 - Every long video and Short gets burned-in captions (SRTs are in `captions/`).
+- **Rockstar tag (from Dec 12):** any post with Rockstar footage credits it as `Footage: @RockstarGames, used for review.` Keep the "Not affiliated with Rockstar Games" line.
 - **Lucia/Jason tags (from Dec 12):** any post where Lucia or Jason appears (official footage, or a player fit worn on either character) gets a description line for whichever character is in it: `Lucia: @mannilpreze on Instagram · Jason: @dylan_rourke on Instagram`. Write "on Instagram" because a bare @ on YouTube links to a YouTube channel with that name.
 
 ## Posting times (from research done Dec 9)
@@ -130,3 +131,8 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Lucia only: `RRCwbc0WZfc` ($385 shorts), `FlT6evDHTj0` (stores; hook shows a woman in a gold dress, likely Lucia).
 - Not tagged (neither character on screen): songs videos, Daft Punk, Billboard, fit callout `TujNkLUojoI`, free NPC drip `fHUhvd3ubic`.
 - $240 shades (Studio upload by the user) shows Jason: add `Jason: @dylan_rourke on Instagram` in Studio.
+
+### Dec 12: @RockstarGames tag added (25 vidIQ credits)
+- `seGrnSS1wiU`, `_Q-TLnX1wSw`, `RRCwbc0WZfc`, `FlT6evDHTj0`, `fHUhvd3ubic`: "Footage: Rockstar Games" changed to "Footage: @RockstarGames".
+- Not changed (no Rockstar footage): songs videos, Daft Punk, Billboard, fit callout, card-only Second Opinion `h3sAlVO3yLg`.
+- $240 shades (user's Studio upload): use "Footage: @RockstarGames".
