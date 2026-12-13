@@ -119,3 +119,7 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - $240 shades: file sent for the user to upload in Studio (not uploaded by me).
 - Publishing dropped the publish time again; it was re-set with update_video (15 vidIQ credits).
 - No tunnel-fit Short: news sites are blocked in this environment.
+
+### Dec 11 GTA long video — posted
+- YouTube `_Q-TLnX1wSw` on Petty Reviews with OG (https://www.youtube.com/watch?v=_Q-TLnX1wSw)
+- Private, scheduled public Sun Dec 13 2026 5:00 PM ET (2026-12-13T22:00:00Z), re-set via update_video after publish dropped the time.
