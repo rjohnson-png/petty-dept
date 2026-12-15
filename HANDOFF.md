@@ -144,3 +144,13 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 - Publishing dropped the times again; all 3 re-set with update_video (15 vidIQ credits).
 - No 9 PM slot: top-fits Short skipped (creator gamertags incomplete), no tunnel fit (news sites blocked).
 - Running low on unreviewed fits for the next daily run.
+
+## Dec 15 daily Shorts (approved, first slot moved to 12:30 PM)
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| Leggings Under Basketball Shorts (crx Jason fit, 7.1) | `fsTRb8-NyEc` | Dec 15, 12:30 PM |
+| Glasses you can't buy / $759 aviators (6.5) | `sWb7KZGfWz8` | Dec 15, 4 PM |
+| $725 tennis shoe sneaker check (6.8) | `CemqQ8KMu3w` | Dec 15, 7 PM |
+
+## Dec 14 Shorts: approved for Wed Dec 16, 12 / 4 / 7 PM ET
+Not uploaded yet (vidIQ allows about 3 uploads a day). Files: `d14-review/short-2026-12-14-{chain2100,brands,vsog}.mp4`; metadata in `scorecards/out/d14/SHORTS.md`. Upload, publish, then re-set publishAt with update_video.
