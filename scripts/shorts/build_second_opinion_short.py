@@ -1,4 +1,5 @@
-# usage: python3 short.py  (reads d12/shorts.json; words from d12/vo_words.json)
+# usage: copy next to shorts.json, vo_words.json, vo-<name>.mp3 and frame9x16.js, then: python3 build_second_opinion_short.py
+# shorts.json fields: name, reel, card, hook (s), cta_word, sub, foot, cta_a, cta_b; optional hook_y (default 960), fix {old: new}
 import json,re,subprocess,os,html
 D=os.path.dirname(os.path.abspath(__file__)); B=D+"/b"
 CFG=json.load(open(D+"/shorts.json")); W=json.load(open(D+"/vo_words.json"))
@@ -61,7 +62,7 @@ for c in CFG:
         if k+1<len(ch): e=min(e,ch[k+1][0][1])
         e=min(e,end); txt=" ".join(x[0] for x in cc)
         if a<H: e=min(e,H)
-        sty,y=("Hook",960) if a<H else ("Default",1660)
+        sty,y=("Hook",c.get("hook_y",960)) if a<H else ("Default",1660)
         L.append(f"Dialogue: 0,{ts(a)},{ts(e)},{sty},,0,0,0,,{{\\pos(540,{y})}}"+" ".join(fmt(x[0]) for x in cc))
         SR.append(f"{k+1}\n{st(a)} --> {st(e)}\n{txt}\n")
     open(f"{B}/{n}.ass","w").write(HDR+"\n".join(L)+"\n"); open(f"{B}/{n}.srt","w").write("\n".join(SR))
