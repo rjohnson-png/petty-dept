@@ -170,4 +170,5 @@ Prices are as shown in South Side Petty's Reels, not re-checked: gtafits.com ret
 | @Loutfik_'s $1,720-boots Lucia fit (6.9) | `o4O3uPkBsmw` | Dec 17, 12 PM |
 | 4 movie cosplays: Tony, Punisher, Tommy, Tyler (7.1) | `MM9XQNnOfGk` | Dec 17, 4 PM |
 | Best GTA 6 store for every vibe (6.7) | `CQyDSx4sbKU` | Dec 17, 7 PM |
+| Weekly tier list: Certified Drip vs Straight to Jail (7.0) | `PaFzzUbHwEc` | Dec 17, 9 PM |
 Note: the scratch build tools were lost in a container change on Dec 16. The builder (`scripts/shorts/build_second_opinion_short.py`, now with `hook_y`) and `scripts/shorts/mkwords.py` are in the repo; copy them next to shorts.json to build.
