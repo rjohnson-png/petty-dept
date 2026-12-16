@@ -55,3 +55,20 @@ Footage: @RockstarGames, used for review. Not affiliated with Rockstar Games.
 ```
 
 **Tags:** gta 6 stores, gta 6 clothing stores, gta 6 outfits, gta 6 fits, bargain world, stock 305, gta 6 clothing prices, petty reviews
+
+---
+
+## 9 PM ET: Weekly tier list, Certified Drip vs Straight to Jail (hook: Reel Dg9SArXvCZy)
+**Title:** This Week's GTA 6 Fits: Certified Drip or Straight to Jail? 🚔 #Shorts
+
+**Description:**
+```
+7 GTA 6 fits from this week, ranked. Certified Drip: the $385 fit and the $805 fit (7.4). Clean: crx's $582 Jason fit and the $240 fit (7.1). Straight to Jail: the $2,572 Lucia fit and the $6,712 fit (6.9), plus the $2,100 chain fit (6.7). Every jail fit cost over $2,000. Week average: 7, clean. Which one got robbed? 👇
+Fits by @ViceCityBaddie, @gemothy, crx, @spideymasc, @Loutfik_ and @notrllysage (gtafits.com, credited by gamertag). Scores from this week's Second Opinion cards. The $2,572 price is as shown in South Side Petty's Reel; it wasn't re-checked.
+Lucia: @mannilpreze on Instagram · Jason: @dylan_rourke on Instagram
+Get your fit rated: DM @OGpettyreviews on Instagram
+Footage: @RockstarGames, used for review. Not affiliated with Rockstar Games.
+#GTA6 #GTA6Fits #GTA6Outfits #PettyReviews #Shorts
+```
+
+**Tags:** gta 6 fits, gta 6 tier list, gta 6 outfits, gta 6 fit check, best gta 6 outfits, gta 6 drip, petty reviews
