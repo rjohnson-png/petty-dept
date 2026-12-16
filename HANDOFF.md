@@ -154,3 +154,11 @@ Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
 
 ## Dec 14 Shorts: approved for Wed Dec 16, 12 / 4 / 7 PM ET
 Not uploaded yet (vidIQ allows about 3 uploads a day). Files: `d14-review/short-2026-12-14-{chain2100,brands,vsog}.mp4`; metadata in `scorecards/out/d14/SHORTS.md`. Upload, publish, then re-set publishAt with update_video.
+
+**Posted Dec 16** (12 PM slot had passed, so the chain Short moved to 9 PM):
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| GTA 6's renamed brands (6.9) | `eUdvOKAMGJA` | Dec 16, 4 PM |
+| Me vs OG (same 5 fits) | `a91mP0oTd7s` | Dec 16, 7 PM |
+| $2,100 chain (6.7) | `bCz_F6Ds44I` | Dec 16, 9 PM |
+No new Shorts built on Dec 16 (today's slots went to the Dec 14 backlog).
