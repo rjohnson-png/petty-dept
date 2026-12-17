@@ -172,3 +172,11 @@ Prices are as shown in South Side Petty's Reels, not re-checked: gtafits.com ret
 | Best GTA 6 store for every vibe (6.7) | `CQyDSx4sbKU` | Dec 17, 7 PM |
 | Weekly tier list: Certified Drip vs Straight to Jail (7.0) | `PaFzzUbHwEc` | Dec 17, 9 PM |
 Note: the scratch build tools were lost in a container change on Dec 16. The builder (`scripts/shorts/build_second_opinion_short.py`, now with `hook_y`) and `scripts/shorts/mkwords.py` are in the repo; copy them next to shorts.json to build.
+
+## Dec 18 (Fri) daily Shorts (built and scheduled Dec 17)
+2 Shorts (Friday). Single-fit splits from the cosplay Reel DhBJdpNS09Q, with OG's ratings from the Reel; prices from the Reel, not re-checked (gtafits.com 403). No tunnel fit (sports sites blocked). vidIQ's publish queue took ~40 min to process these.
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| Tommy Vercetti cosplay by @Kratos476tame, $214 (7.6, OG 8) | `o5d9ebpJ2d4` | Dec 18, 12 PM |
+| Tyler Durden cosplay by @Redhood, $450 (7.9, OG 9) | `9b6Vi0q0Q2U` | Dec 18, 4 PM |
+
