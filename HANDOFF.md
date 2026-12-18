@@ -1,0 +1,189 @@
+# Handoff: Petty Reviews with OG
+
+Written Dec 9, 2026, before vidIQ is switched to the OGpettyreviews@gmail.com login.
+A new session should read this first.
+
+## Accounts
+
+| Platform | Account | Notes |
+|---|---|---|
+| YouTube | Petty Reviews with OG, @pettyreviews-og, `UCsBLUhEgRItpFFeajY-UGkA` | Channel all the videos below are on |
+| Instagram | @OGpettyreviews | **Not connected to vidIQ yet.** vidIQ plan allows 1 Instagram account |
+| Instagram | @south_side_petty | Main brand; disconnected from vidIQ. Fit reviews and Twitch clips |
+| Email | OGpettyreviews@gmail.com | Gmail connector is connected; fit submissions come in here |
+| TikTok | @pettydept | |
+
+## vidIQ login
+
+Since Dec 9, vidIQ is signed in as **ogpettyreviews@gmail.com**.
+
+- Petty Reviews with OG is linked and `canPublish` is true.
+- Credits: 2,000, refilling Jan 9, 2027.
+- No Instagram account is connected yet.
+- Drafts made under the earlier vidIQ logins aren't visible from this one.
+
+## First steps in the new session
+
+1. Run `vidiq_user_channels`. If the YouTube channel isn't listed, link it with `vidiq_connect_youtube_channel`.
+2. Run `vidiq_balance` to see the new account's credits.
+3. Run `vidiq_user_videos` and compare against the schedule below.
+
+## YouTube schedule (all times ET)
+
+| Video | ID | Goes public | Captions |
+|---|---|---|---|
+| The 10 Most-Streamed GTA 6 Songs (long) | `Cthxg-zXqJg` | Public since Dec 8, 12 PM | SRT still needs uploading in Studio |
+| The #1 Most-Streamed GTA 6 Song Is NOT Justice | `mphwHD7zm6c` | Public since Dec 8, 5 PM | SRT still needs uploading in Studio |
+| A Daft Punk Member Is On The GTA 6 Soundtrack | `Lxx7je0AKH4` | Dec 9, 5 PM | Burned in. Tags added in Studio |
+| Your GTA 6 Fit Is Trash. Prove Me Wrong. | `TujNkLUojoI` | Dec 10, 12 PM | Burned in |
+| GTA 6's Soundtrack Just Made Billboard History | Uploaded by hand in Studio on Dec 9 (ID not recorded yet) | Dec 10, 5 PM | Burned in |
+| OG Rates Jason & Lucia's GTA 6 Fits | `seGrnSS1wiU` | Fri Dec 11, 4 PM | Burned in |
+
+**Old copies without captions:** deleted in Studio on Dec 9.
+
+## Limits
+
+- vidIQ: 3 YouTube uploads a day, resetting at midnight PT (3 AM ET). That limit was on the old login; check whether the new one has the same.
+- Uploads in YouTube Studio don't count toward vidIQ's limit.
+- Free in vidIQ: drafts, uploading and publishing. Costs credits: comment checks (5), watching a Reel (10), video edits (5).
+- vidIQ can't post or reply to Instagram comments. It can reply to YouTube comments only.
+
+## Rules (always apply)
+
+- Don't post anything without the user approving the draft first.
+- Flag uncertainty. Never invent sources, URLs, quotes or stats.
+- Note when a topic may have changed since the latest data.
+- Parody reviews are fine, but no Yelp name or branding.
+- No copyrighted album audio. No AI-generated fake GTA footage.
+- Viewer fits need permission (wording is in `scripts/og-rates-fits-plan.md`), and the gamertag must be credited.
+- Don't bypass Cloudflare or bot protection.
+- Every long video and Short gets burned-in captions (SRTs are in `captions/`).
+- **Rockstar tag (from Dec 12):** any post with Rockstar footage credits it as `Footage: @RockstarGames, used for review.` Keep the "Not affiliated with Rockstar Games" line.
+- **Lucia/Jason tags (from Dec 12):** any post where Lucia or Jason appears (official footage, or a player fit worn on either character) gets a description line for whichever character is in it: `Lucia: @mannilpreze on Instagram · Jason: @dylan_rourke on Instagram`. Write "on Instagram" because a bare @ on YouTube links to a YouTube channel with that name.
+
+## Posting times (from research done Dec 9)
+
+- Fit-review Shorts: **Fit Check Friday at 4–5 PM ET** is the main slot. Thursday 5 PM is second. Saturday or Sunday 7–9 PM is a test slot.
+- Keep weekday 12 PM for long videos.
+- These are general studies; switch to the channel's own Studio data once there are 10–15 Shorts.
+
+## Weekly jobs
+
+- **Fridays at 8:13 AM ET:** a scheduled task (`trig_012ewLfwSmkMGw9GXeS3U2Tx`) builds the "Second Opinion" long video from the week's @south_side_petty fit reviews, following `scripts/weekly-second-opinion.md`. It only makes a draft; the user approves before anything is posted.
+
+## Open items
+
+- Upload SRTs in Studio for `Cthxg-zXqJg` and `mphwHD7zm6c`.
+- Connect @OGpettyreviews Instagram to vidIQ once the user is ready.
+- Second-opinion score cards for 4 @south_side_petty review Reels are in `scorecards/` (see its README). The user posts the comments and cards by hand, because vidIQ can't post Instagram comments.
+- Waiting on an answer: Shorts 2 and 3 show the @SouthSidePetty handle. Swap it to @pettyreviews-og on future Shorts?
+- "OG Rates YOUR Fits #1" once 3–5 submissions arrive (sort email into Fits/To Rate, Fits/Needs Gamertag, Fits/Rated).
+- Prices for the Signature menu in the tattoo-shop episode (`scripts/petty-reviews-tattoo-shops.md`).
+- PR #2 on branch `claude/gta6-video-performance-jjdqrm`: merge only with the user's approval.
+
+## Where things are
+
+- `scripts/og-rates-fits-plan.md`: fit-review plan, submission methods, permission wording, score-card template.
+- `captions/`: SRT files for every video above.
+- `scripts/`: video scripts.
+- `scorecards/`: Fit Check card template, generator and finished cards.
+
+## Dec 10 change: response content lives on Petty Reviews with OG
+- Second Opinion / response Shorts and score cards about @south_side_petty reviews now post to **@pettyreviews-og**, not South Side Petty.
+- The Friday task (`trig_012ewLfwSmkMGw9GXeS3U2Tx`) now drafts for Petty Reviews with OG.
+- Second Opinion v2 Short: YouTube `h3sAlVO3yLg`, uploaded private, goes public Fri Dec 11 4 PM ET (21:00Z).
+- Community posts with the card images: the user posts them in Studio (vidIQ can't).
+
+## Daily 4 Shorts (from Sat Dec 12)
+- Scheduled task "Daily 4 Shorts" (`trig_01Khii6uEwBJNF1MUYvVYJgR`), every day 8:48 AM ET. Spec: `scripts/daily-4-shorts.md`.
+- Slots 12 PM / 4 PM / 7 PM / 9 PM ET on @pettyreviews-og. Drafts only until the user approves.
+- 3 upload via vidIQ (daily limit, unconfirmed on this login); the 4th goes to the user for Studio.
+
+## NBA/NFL tunnel-fit test (Dec 12–26)
+- Daily: 3 GTA + 1 tunnel-fit Short on @pettyreviews-og. Weekly tunnel tier list on Tuesdays. Spec: `scripts/tunnel-fits.md`.
+- Card-only (no team/league photos, no AI athletes). Prices only from real listings.
+- Dec 26: compare results and decide whether sports gets its own channel.
+
+## Friday long videos (from Dec 11)
+- 3 long videos every Friday on @pettyreviews-og: GTA 6 fits, NBA tunnel fits, NFL tunnel fits (5–8 min each). Spec: `scripts/friday-long-videos.md`.
+- Tuesday tunnel tier list dropped. Fridays get 2 Shorts instead of 4.
+
+## Dec 11: Friday GTA long video (Second Opinion, week of Dec 11)
+- Built 7:36, 1920x1080, with burned-in captions (voiceover and reel audio). Build script: `scripts/longvideo/build_second_opinion.py`; timings live in `scripts/longvideo/*-2026-12-11.*`.
+- Captions SRT: `captions/ssp-second-opinion-week-2026-12-11.srt`.
+- vidIQ uploadId `057be814-53d3-4311-ad91-228cd4287f65`. Draft postId `1d6b2421-a8a5-45c3-81fd-4b51325384a5` (rev 6b4c9f5f): private, planned 5 PM ET Dec 11 on Petty Reviews with OG. **Not published; waiting on the user's approval.** After publishing, re-set publishAt with update_video.
+- Credits: ElevenLabs 1,024 (about 12.9k left until about Jan 2). vidIQ about 48.
+
+## Dec 12 daily Shorts (posted after approval, late, so the slots moved)
+- Free NPC drip: `fHUhvd3ubic`. Public since Dec 12, 7:30 PM ET.
+- 3 stores: `FlT6evDHTj0`. Private, goes public Dec 12, 10:30 PM ET (03:30Z Dec 13).
+- $385 shorts: `RRCwbc0WZfc`. Private, goes public Dec 13, 10:00 AM ET.
+- $240 shades: file sent for the user to upload in Studio (not uploaded by me).
+- Publishing dropped the publish time again; it was re-set with update_video (15 vidIQ credits).
+- No tunnel-fit Short: news sites are blocked in this environment.
+
+### Dec 11 GTA long video — posted
+- YouTube `_Q-TLnX1wSw` on Petty Reviews with OG (https://www.youtube.com/watch?v=_Q-TLnX1wSw)
+- Private, scheduled public Sun Dec 13 2026 5:00 PM ET (2026-12-13T22:00:00Z), re-set via update_video after publish dropped the time.
+
+### Dec 12: Lucia/Jason tags added to existing videos (25 vidIQ credits)
+- Both: `seGrnSS1wiU`, `h3sAlVO3yLg`, `_Q-TLnX1wSw`.
+- Lucia only: `RRCwbc0WZfc` ($385 shorts), `FlT6evDHTj0` (stores; hook shows a woman in a gold dress, likely Lucia).
+- Not tagged (neither character on screen): songs videos, Daft Punk, Billboard, fit callout `TujNkLUojoI`, free NPC drip `fHUhvd3ubic`.
+- $240 shades (Studio upload by the user) shows Jason: add `Jason: @dylan_rourke on Instagram` in Studio.
+
+### Dec 12: @RockstarGames tag added (25 vidIQ credits)
+- `seGrnSS1wiU`, `_Q-TLnX1wSw`, `RRCwbc0WZfc`, `FlT6evDHTj0`, `fHUhvd3ubic`: "Footage: Rockstar Games" changed to "Footage: @RockstarGames".
+- Not changed (no Rockstar footage): songs videos, Daft Punk, Billboard, fit callout, card-only Second Opinion `h3sAlVO3yLg`.
+- $240 shades (user's Studio upload): use "Footage: @RockstarGames".
+
+### Dec 13 daily Shorts — posted (approved 12:09 PM ET, so slot 1 moved from 12 to 2 PM)
+- ears805 (@gemothy, 7.4): `iCXGP4uJxSI`. Private, goes public 2:00 PM ET (19:00Z).
+- chain6712 (@notrllysage, 6.9): `eodi97GsH3E`. Private, goes public 4:00 PM ET (21:00Z).
+- legends (@Mariano4573/@Kratos476fame/@kvviks, 7.2): `WKnwSS5IcKU`. Private, goes public 7:00 PM ET (00:00Z Dec 14).
+- Publishing dropped the times again; all 3 re-set with update_video (15 vidIQ credits).
+- No 9 PM slot: top-fits Short skipped (creator gamertags incomplete), no tunnel fit (news sites blocked).
+- Running low on unreviewed fits for the next daily run.
+
+## Dec 15 daily Shorts (approved, first slot moved to 12:30 PM)
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| Leggings Under Basketball Shorts (crx Jason fit, 7.1) | `fsTRb8-NyEc` | Dec 15, 12:30 PM |
+| Glasses you can't buy / $759 aviators (6.5) | `sWb7KZGfWz8` | Dec 15, 4 PM |
+| $725 tennis shoe sneaker check (6.8) | `CemqQ8KMu3w` | Dec 15, 7 PM |
+
+## Dec 14 Shorts: approved for Wed Dec 16, 12 / 4 / 7 PM ET
+Not uploaded yet (vidIQ allows about 3 uploads a day). Files: `d14-review/short-2026-12-14-{chain2100,brands,vsog}.mp4`; metadata in `scorecards/out/d14/SHORTS.md`. Upload, publish, then re-set publishAt with update_video.
+
+**Posted Dec 16** (12 PM slot had passed, so the chain Short moved to 9 PM):
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| GTA 6's renamed brands (6.9) | `eUdvOKAMGJA` | Dec 16, 4 PM |
+| Me vs OG (same 5 fits) | `a91mP0oTd7s` | Dec 16, 7 PM |
+| $2,100 chain (6.7) | `bCz_F6Ds44I` | Dec 16, 9 PM |
+No new Shorts built on Dec 16 (today's slots went to the Dec 14 backlog).
+
+## Dec 17 daily Shorts (built Dec 16, approved and scheduled Dec 16)
+Prices are as shown in South Side Petty's Reels, not re-checked: gtafits.com returned Cloudflare 403 to this container on Dec 16 (user chose "use the Reels' prices, flagged"). No tunnel fit (sports sites blocked).
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| @Loutfik_'s $1,720-boots Lucia fit (6.9) | `o4O3uPkBsmw` | Dec 17, 12 PM |
+| 4 movie cosplays: Tony, Punisher, Tommy, Tyler (7.1) | `MM9XQNnOfGk` | Dec 17, 4 PM |
+| Best GTA 6 store for every vibe (6.7) | `CQyDSx4sbKU` | Dec 17, 7 PM |
+| Weekly tier list: Certified Drip vs Straight to Jail (7.0) | `PaFzzUbHwEc` | Dec 17, 9 PM |
+Note: the scratch build tools were lost in a container change on Dec 16. The builder (`scripts/shorts/build_second_opinion_short.py`, now with `hook_y`) and `scripts/shorts/mkwords.py` are in the repo; copy them next to shorts.json to build.
+
+## Dec 18 (Fri) daily Shorts (built and scheduled Dec 17)
+2 Shorts (Friday). Single-fit splits from the cosplay Reel DhBJdpNS09Q, with OG's ratings from the Reel; prices from the Reel, not re-checked (gtafits.com 403). No tunnel fit (sports sites blocked). vidIQ's publish queue took ~40 min to process these.
+| Short | ID | Goes public (ET) |
+|---|---|---|
+| Tommy Vercetti cosplay by @Kratos476tame, $214 (7.6, OG 8) | `o5d9ebpJ2d4` | Dec 18, 12 PM |
+| Tyler Durden cosplay by @Redhood, $450 (7.9, OG 9) | `9b6Vi0q0Q2U` | Dec 18, 4 PM |
+
+
+## Dec 18 (Fri) long videos
+- GTA "Second Opinion: Week of Dec 18" (6:48) on Petty Reviews with OG: `VfIohfoKzP0`, private, goes public 5 PM ET Dec 18
+  (approved; time re-set with update_video after upload, 5 vidIQ credits). Credits: ElevenLabs 1,109 (VO), vidIQ 12 + 5.
+  Builder: scripts/longvideo/build_second_opinion-2026-12-18.py. Captions: captions/ssp-second-opinion-week-2026-12-18.srt.
+- NBA and NFL tunnel-fit videos: skipped this week at the user's request (Dec 18). Both scheduled tasks stay on for next Friday.
+- Dec 18 7 PM / 9 PM Shorts (@brown1__, @giobiwanx) built as drafts, awaiting approval (scorecards/out/d18/SHORTS.md).
