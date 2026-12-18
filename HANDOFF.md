@@ -180,3 +180,10 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 | Tommy Vercetti cosplay by @Kratos476tame, $214 (7.6, OG 8) | `o5d9ebpJ2d4` | Dec 18, 12 PM |
 | Tyler Durden cosplay by @Redhood, $450 (7.9, OG 9) | `9b6Vi0q0Q2U` | Dec 18, 4 PM |
 
+
+## Dec 18 (Fri) long videos
+- GTA "Second Opinion: Week of Dec 18" (6:48) on Petty Reviews with OG: `VfIohfoKzP0`, private, goes public 5 PM ET Dec 18
+  (approved; time re-set with update_video after upload, 5 vidIQ credits). Credits: ElevenLabs 1,109 (VO), vidIQ 12 + 5.
+  Builder: scripts/longvideo/build_second_opinion-2026-12-18.py. Captions: captions/ssp-second-opinion-week-2026-12-18.srt.
+- NBA and NFL tunnel-fit videos: skipped this week at the user's request (Dec 18). Both scheduled tasks stay on for next Friday.
+- Dec 18 7 PM / 9 PM Shorts (@brown1__, @giobiwanx) built as drafts, awaiting approval (scorecards/out/d18/SHORTS.md).
