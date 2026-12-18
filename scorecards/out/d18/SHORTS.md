@@ -39,3 +39,45 @@ Footage: @RockstarGames, used for review. Not affiliated with Rockstar Games.
 ```
 
 **Tags:** gta 6 fits, gta 6 cosplay, tyler durden, fight club, gta 6 outfits, gta 6 fit check, gta 6 thrift, petty reviews
+
+---
+
+# Dec 18 evening Shorts: 2 more (added Dec 18)
+
+The NBA and NFL Friday long videos were skipped this week, so the 7 PM and 9 PM slots opened up. Both Shorts use the two
+new @south_side_petty Reels (DhEUW0KTpEB, Dec 17; DhEvc75t5TL, Dec 18), which hadn't had their own Short yet. Cards: scorecards/day-2026-12-18-week.py.
+Prices and OG's /20 scores are as shown in South Side Petty's Reels (sourced from gtafits.com); gtafits.com returned Cloudflare 403, so they weren't re-checked.
+
+---
+
+## 7 PM ET: @brown1__'s Lucia fit, $1,100 boots (7.1, OG 15.9/20)
+**Title:** $1,100 Boots You Can't Even See? OG Said 15.9. I Said 7.1 👢 #Shorts
+
+**Description:**
+```
+$1,100 burgundy boots, swallowed by $25 jeans. Plus $1,380 in gold bangles on one wrist. OG gave this Lucia fit 15.9/20. My score: 7.1, clean. Who's right? 👇
+Fit by @brown1__ (gtafits.com, credited by gamertag). Prices and OG's score as shown in South Side Petty's Reel (sourced from gtafits.com).
+Lucia: @mannilpreze on Instagram
+Get your fit rated: DM @OGpettyreviews on Instagram
+Footage: @RockstarGames, used for review. Not affiliated with Rockstar Games.
+#GTA6 #GTA6Fits #Lucia #PettyReviews #Shorts
+```
+
+**Tags:** gta 6 fits, gta 6 lucia, lucia outfit, gta 6 outfits, gta 6 fit check, gta 6 boots, petty reviews, second opinion
+
+---
+
+## 9 PM ET: @giobiwanx's Jason as Arthur Morgan, $1,395 boots (7.2, OG 14.9/20)
+**Title:** $1,395 Boots… Parked in the Weeds? OG Said 14.9. I Said 7.2 🤠 #Shorts
+
+**Description:**
+```
+Jason dressed as a cowboy: $25 chore jacket, $135 pinstripe shirt, and $1,395 Chelsea boots. That's 84% of the fit, sitting in the weeds. OG gave it 14.9/20. My score: 7.2, clean. Who's right? 👇
+Fit by @giobiwanx (gtafits.com, credited by gamertag). Prices and OG's score as shown in South Side Petty's Reel (sourced from gtafits.com).
+Jason: @dylan_rourke on Instagram
+Get your fit rated: DM @OGpettyreviews on Instagram
+Footage: @RockstarGames, used for review. Not affiliated with Rockstar Games.
+#GTA6 #GTA6Fits #Jason #PettyReviews #Shorts
+```
+
+**Tags:** gta 6 fits, gta 6 jason, jason outfit, arthur morgan, cowboy fit, gta 6 outfits, gta 6 fit check, petty reviews
