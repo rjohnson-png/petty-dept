@@ -191,3 +191,7 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 ## Dec 19 (Sat) Shorts — scheduled (private until publish time, set via update_video)
 - 4 PM ET giobiwanx AIdaA5cueQE · 5:30 PM ET brown1 Stn1GNieifE (moved from missed 12 PM slot, user approved) · 7 PM ET grillz zvBtQEjCbB0 · 9 PM ET couples Wby_o8TTZo8
 - Credits: ElevenLabs ~413, vidIQ 5 (Reels list) + 20 (4 × update_video)
+
+## Dec 20 (Sun) Shorts — BUILT Dec 19, awaiting approval (do not rebuild in the 8:48 AM run)
+- 3 Shorts in `d20-review/` (tony 12 PM, punisher 4 PM, watches 7 PM); metadata `scorecards/out/d20/SHORTS.md`. No tunnel fit (sites blocked).
+- Credits: ElevenLabs ~643 (191 + 211.5 + 240.5), vidIQ 5 (Reels list; watches Reel import free).
