@@ -187,3 +187,7 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
   Builder: scripts/longvideo/build_second_opinion-2026-12-18.py. Captions: captions/ssp-second-opinion-week-2026-12-18.srt.
 - NBA and NFL tunnel-fit videos: skipped this week at the user's request (Dec 18). Both scheduled tasks stay on for next Friday.
 - Dec 18 7 PM / 9 PM Shorts (@brown1__, @giobiwanx) built as drafts, awaiting approval (scorecards/out/d18/SHORTS.md).
+
+## Dec 19 (Sat) Shorts — scheduled (private until publish time, set via update_video)
+- 4 PM ET giobiwanx AIdaA5cueQE · 5:30 PM ET brown1 Stn1GNieifE (moved from missed 12 PM slot, user approved) · 7 PM ET grillz zvBtQEjCbB0 · 9 PM ET couples Wby_o8TTZo8
+- Credits: ElevenLabs ~413, vidIQ 5 (Reels list) + 20 (4 × update_video)
