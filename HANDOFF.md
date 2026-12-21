@@ -195,3 +195,9 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 ## Dec 20 (Sun) Shorts — BUILT Dec 19, awaiting approval (do not rebuild in the 8:48 AM run)
 - 3 Shorts in `d20-review/` (tony 12 PM, punisher 4 PM, watches 7 PM); metadata `scorecards/out/d20/SHORTS.md`. No tunnel fit (sites blocked).
 - Credits: ElevenLabs ~643 (191 + 211.5 + 240.5), vidIQ 5 (Reels list; watches Reel import free).
+
+## Dec 20 Shorts — posted
+- Punisher `jOeju7pwMTA` public Dec 20 4 PM ET; watches `45DfJbeaq0g` public Dec 20 7 PM ET (~1,060–1,080 views by Dec 21 12:30 PM ET).
+- Tony Montana (vidIQ uploadId 6f3d0aec-ce72-4704-aa05-ea9941c22109) not posted yet: approvals came after 12 PM both days.
+- Finding: YouTube KEPT the publishAt from the vidIQ draft even though vidiq_social_post_status showed scheduledFor null. Verify with vidiq_get_videos_by_ids before paying for update_video.
+- Dec 21: no new @south_side_petty Reels; nothing new built.
