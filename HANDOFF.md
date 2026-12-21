@@ -207,3 +207,7 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Why only 2: no new @south_side_petty Reels since Dec 19; all Reel fits already split; tunnel fits blocked.
 - **Dec 22 8:48 AM daily run: don't rebuild these.** Only re-check Reels; if new Reels exist, build extras for 7/9 PM.
 - Not uploaded. Nothing posted.
+
+## Tony Montana Short uploaded (checked Dec 21 19:30Z)
+- YouTube ID `vpjOkOAahHw` — https://www.youtube.com/watch?v=vpjOkOAahHw
+- Status completed; private until publishAt Dec 21 4 PM ET (21:00Z). No update_video, no re-publish.
