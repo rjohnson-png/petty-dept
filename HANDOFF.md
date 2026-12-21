@@ -211,3 +211,8 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 ## Tony Montana Short uploaded (checked Dec 21 19:30Z)
 - YouTube ID `vpjOkOAahHw` — https://www.youtube.com/watch?v=vpjOkOAahHw
 - Status completed; private until publishAt Dec 21 4 PM ET (21:00Z). No update_video, no re-publish.
+
+## Dec 22 Shorts approved + scheduled (Dec 21 ~4:35 PM ET)
+- Tier list: `11TmP7SZubs` (postId 61b1836d-…), private → public Dec 22 12 PM ET.
+- Me vs OG: `VNN3VBu9W4M` (postId b00ee5d2-…), private → public Dec 22 4 PM ET.
+- Status shows scheduledFor null as usual; YouTube keeps publishAt. Don't update_video or re-publish.
