@@ -201,3 +201,9 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Tony Montana (vidIQ uploadId 6f3d0aec-ce72-4704-aa05-ea9941c22109) not posted yet: approvals came after 12 PM both days.
 - Finding: YouTube KEPT the publishAt from the vidIQ draft even though vidiq_social_post_status showed scheduledFor null. Verify with vidiq_get_videos_by_ids before paying for update_video.
 - Dec 21: no new @south_side_petty Reels; nothing new built.
+
+## Dec 22 Shorts built (Dec 21), awaiting approval
+- 2 Shorts: weekly tier list (12 PM ET) + Me vs OG (4 PM ET). Files: `d22-review/`, spec `scorecards/out/d22/SHORTS.md`, cards `scorecards/day-2026-12-22.py`.
+- Why only 2: no new @south_side_petty Reels since Dec 19; all Reel fits already split; tunnel fits blocked.
+- **Dec 22 8:48 AM daily run: don't rebuild these.** Only re-check Reels; if new Reels exist, build extras for 7/9 PM.
+- Not uploaded. Nothing posted.
