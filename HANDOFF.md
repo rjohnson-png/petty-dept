@@ -216,3 +216,8 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Tier list: `11TmP7SZubs` (postId 61b1836d-…), private → public Dec 22 12 PM ET.
 - Me vs OG: `VNN3VBu9W4M` (postId b00ee5d2-…), private → public Dec 22 4 PM ET.
 - Status shows scheduledFor null as usual; YouTube keeps publishAt. Don't update_video or re-publish.
+
+## Dec 22 extra Shorts built (daily run, 8:48 AM ET), awaiting approval
+- New SSP Reels: DhOcuggh5y7 (Lucia $2,005, @HxA_RSHA31), DhOIKKziPH6 (Jason leopard $775, @igotaurabro), DhO4FfnB33Y (rank 5 fits — HELD for Dec 23).
+- Built: lucia (7 PM, 6.9) + jason (9 PM, 6.4). Files `d22-review/{lucia,jason}.mp4`, spec `scorecards/out/d22x/SHORTS.md`, cards `scorecards/day-2026-12-22x.py`.
+- Not uploaded. Source: GTA6Help.com prices as shown in the Reels.
