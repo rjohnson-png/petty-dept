@@ -221,3 +221,8 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - New SSP Reels: DhOcuggh5y7 (Lucia $2,005, @HxA_RSHA31), DhOIKKziPH6 (Jason leopard $775, @igotaurabro), DhO4FfnB33Y (rank 5 fits — HELD for Dec 23).
 - Built: lucia (7 PM, 6.9) + jason (9 PM, 6.4). Files `d22-review/{lucia,jason}.mp4`, spec `scorecards/out/d22x/SHORTS.md`, cards `scorecards/day-2026-12-22x.py`.
 - Not uploaded. Source: GTA6Help.com prices as shown in the Reels.
+
+## Dec 23 Shorts built (daily run), awaiting approval
+- Dec 22 lucia/jason extras were never approved or posted → reoffered for Dec 23 12 PM / 4 PM.
+- New: items (7 PM, 7.5, Reel DhQjVIRuK7s) + rank (9 PM, avg 7.0, Reel DhO4FfnB33Y). Files `d23-review/`, spec `scorecards/out/d23/SHORTS.md`.
+- Other new SSP Reels (DhRZ1ErhMX7 Gold Bars leak, DhRW8jNqG9I tank glitch, DhQ6oMgI_Wl 89% story) are news, not fit reviews: skipped.
