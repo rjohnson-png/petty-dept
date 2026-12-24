@@ -241,3 +241,7 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 | 7 PM | lucia | N1XJWc8w5dI | 86ead10d-8698-4372-91f3-e077aad3aaae | bfa95ed2-1c8d-4f2f-a683-aae5bcc1bd0d |
 | 9 PM | rank | -1V3JtvBmEI | 5418d3f1-4c2b-48e1-bd75-ed93e355311b | 4920bab4-019e-429e-b2d0-13e11219c983 |
 - Still unposted backlog: jason (d22-review/jason.mp4). Use it in the next run before building new.
+
+## Dec 25 Shorts (built Dec 24 on request)
+- 12 PM jason SCHEDULED (S7mSZytnzj4). 4 PM free-fits draft 64eed30b… awaiting approval (see scorecards/out/d25/SHORTS.md).
+- Backlog now empty. The Dec 25 daily trigger run should not rebuild these; just publish the free-fits draft once approved.
