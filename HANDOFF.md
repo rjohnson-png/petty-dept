@@ -226,3 +226,9 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Dec 22 lucia/jason extras were never approved or posted → reoffered for Dec 23 12 PM / 4 PM.
 - New: items (7 PM, 7.5, Reel DhQjVIRuK7s) + rank (9 PM, avg 7.0, Reel DhO4FfnB33Y). Files `d23-review/`, spec `scorecards/out/d23/SHORTS.md`.
 - Other new SSP Reels (DhRZ1ErhMX7 Gold Bars leak, DhRW8jNqG9I tank glitch, DhQ6oMgI_Wl 89% story) are news, not fit reviews: skipped.
+
+## Dec 24 Shorts (daily run), awaiting approval
+- No approvals received since Dec 21. Backlog unposted: lucia, jason (Dec 22), items, rank (Dec 23).
+- Built 1 new: racers (Reel DhUS-TGBrvs, @bek103745, 7.1 vs OG 15.9/20). Offered: racers 12 PM, items 4 PM, lucia 7 PM, rank 9 PM; jason held.
+- Rank Short open question: fit 5 (winter parka) image shows snow / possible Tim Hortons — may not be GTA 6 footage. Asked user.
+- If still no approval, next runs should reuse backlog rather than build more.
