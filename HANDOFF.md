@@ -232,3 +232,12 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Built 1 new: racers (Reel DhUS-TGBrvs, @bek103745, 7.1 vs OG 15.9/20). Offered: racers 12 PM, items 4 PM, lucia 7 PM, rank 9 PM; jason held.
 - Rank Short open question: fit 5 (winter parka) image shows snow / possible Tim Hortons — may not be GTA 6 footage. Asked user.
 - If still no approval, next runs should reuse backlog rather than build more.
+
+## Dec 24 Shorts scheduled (approved)
+| Slot ET | Short | YouTube | postId | uploadId |
+|---|---|---|---|---|
+| 12 PM | racers | D9b4_FSIlgg | e5f790e2-407e-4e0c-a150-ed4a1195e62c | af1a2c02-10d5-4bc5-be6e-f7320ee0f83a |
+| 4 PM | items | FLK9n_POiLM | 1c03acb5-a3cb-4185-b89d-558c34240c00 | 6391581a-6a6b-4433-819e-d5a89ede7f0d |
+| 7 PM | lucia | N1XJWc8w5dI | 86ead10d-8698-4372-91f3-e077aad3aaae | bfa95ed2-1c8d-4f2f-a683-aae5bcc1bd0d |
+| 9 PM | rank | -1V3JtvBmEI | 5418d3f1-4c2b-48e1-bd75-ed93e355311b | 4920bab4-019e-429e-b2d0-13e11219c983 |
+- Still unposted backlog: jason (d22-review/jason.mp4). Use it in the next run before building new.
