@@ -1,0 +1,2 @@
+// usage: node scorecards/shot.js page.html out.png [--transparent]
+const {chromium}=require('playwright');(async()=>{const t=process.argv.includes('--transparent');const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:1});await p.goto('file://'+process.argv[2]);await p.waitForTimeout(500);await p.screenshot({path:process.argv[3],omitBackground:t});await b.close();})();
