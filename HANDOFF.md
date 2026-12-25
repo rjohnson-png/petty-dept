@@ -251,3 +251,4 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - vidIQ draft 2baf7f96-e2fb-4c89-958d-d935b07a1e42 (rev 11591b06), private, planned 5 PM ET Dec 25. NOT published; awaiting approval.
 - Builder: `scripts/longvideo/build_second_opinion-2026-12-25.py`. Captions: `captions/ssp-second-opinion-week-2026-12-25.srt`.
 - Credits: ElevenLabs 1,041.5 (VO). vidIQ 2 (two transcriptions).
+- Dec 25 4 PM free-fits Short approved and scheduled: YouTube bhW0rPtvTYY (post 64eed30b).
