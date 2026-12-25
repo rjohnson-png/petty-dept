@@ -245,3 +245,9 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 ## Dec 25 Shorts (built Dec 24 on request)
 - 12 PM jason SCHEDULED (S7mSZytnzj4). 4 PM free-fits draft 64eed30b… awaiting approval (see scorecards/out/d25/SHORTS.md).
 - Backlog now empty. The Dec 25 daily trigger run should not rebuild these; just publish the free-fits draft once approved.
+
+### Dec 25 GTA Second Opinion (long video)
+- 7:24, 8 reviews (couples, watches, lucia, jason, rank, items, racers, free). −14.1 LUFS, −1.2 dBTP.
+- vidIQ draft 2baf7f96-e2fb-4c89-958d-d935b07a1e42 (rev 11591b06), private, planned 5 PM ET Dec 25. NOT published; awaiting approval.
+- Builder: `scripts/longvideo/build_second_opinion-2026-12-25.py`. Captions: `captions/ssp-second-opinion-week-2026-12-25.srt`.
+- Credits: ElevenLabs 1,041.5 (VO). vidIQ 2 (two transcriptions).
