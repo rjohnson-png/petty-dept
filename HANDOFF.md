@@ -252,3 +252,6 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 - Builder: `scripts/longvideo/build_second_opinion-2026-12-25.py`. Captions: `captions/ssp-second-opinion-week-2026-12-25.srt`.
 - Credits: ElevenLabs 1,041.5 (VO). vidIQ 2 (two transcriptions).
 - Dec 25 4 PM free-fits Short approved and scheduled: YouTube bhW0rPtvTYY (post 64eed30b).
+
+### Dec 27 (Sun)
+- No new SSP fit-review Reels (new ones are SixM/ZexM news, weapons, vignetting, a gloves glitch). Nothing built. Dec 26 Shorts (date, shades) still unapproved: offered for today's 12 PM / 4 PM. vidIQ 5 (Reels list).
