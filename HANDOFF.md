@@ -255,3 +255,7 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 
 ### Dec 27 (Sun)
 - No new SSP fit-review Reels (new ones are SixM/ZexM news, weapons, vignetting, a gloves glitch). Nothing built. Dec 26 Shorts (date, shades) still unapproved: offered for today's 12 PM / 4 PM. vidIQ 5 (Reels list).
+
+## Dec 28 (Mon) Shorts
+- Uploaded and scheduled after user OK: date 4 PM ET (52TmCWYJetA), free3 7 PM ET (rkYifFju3kM), shades 9 PM ET (AFGUBUZ7zBg). Private until publishAt.
+- tattoo: 12 PM slot passed before upload finished; draft 6f3bf8da-ead9-41b0-adca-ace87fabb9cd (uploadId 31d9d69b-f832-480c-aaea-df15c530e242) awaiting a new time.
