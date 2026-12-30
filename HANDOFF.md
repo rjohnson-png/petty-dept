@@ -259,3 +259,8 @@ Note: the scratch build tools were lost in a container change on Dec 16. The bui
 ## Dec 28 (Mon) Shorts
 - Uploaded and scheduled after user OK: date 4 PM ET (52TmCWYJetA), free3 7 PM ET (rkYifFju3kM), shades 9 PM ET (AFGUBUZ7zBg). Private until publishAt.
 - tattoo: 12 PM slot passed before upload finished; draft 6f3bf8da-ead9-41b0-adca-ace87fabb9cd (uploadId 31d9d69b-f832-480c-aaea-df15c530e242) awaiting a new time.
+
+## Dec 29 (Tue) Shorts
+- User approved "Upload all 4" at 10:20 PM ET, after every Dec 29 slot had passed. Files are uploaded to vidIQ but NOT scheduled; waiting on new times.
+- uploadIds: nola 7621b4b6-904b-4f4d-8414-f34263f23f0a · hell 3338ef0c-0e8d-4365-a353-b10c89eb9318 · hats 20f9b6ab-9c22-49e9-9cbc-cd715d01ccf9. Tattoo: existing draft 6f3bf8da (needs a new publishAt via draft_update). Copy: scorecards/out/d29/SHORTS.md, d28/SHORTS.md.
+- If these take the Dec 30 slots, the Dec 30 daily run should not build 4 more.
